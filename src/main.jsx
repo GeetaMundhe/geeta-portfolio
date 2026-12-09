@@ -61,26 +61,170 @@ const skills = [
 
 
 
+
+
 const experience = [
   {
-    role: "Senior Web Developer",
-    company: "The Alchemist Ark",
+    company: "The Alchemist Ark Pvt. Ltd.",
     date: "May 2025 – Present",
-    detail: "Working on the Third Rock Wealth platform. Developing reusable React components for screener, fund and watchlist modules using React Hooks and Context API. Integrating REST APIs, implementing dynamic data rendering and client-side error handling. Optimizing application performance using React.lazy, Suspense, useMemo and useCallback."
+    role: "Frontend Developer",
+    detail:
+      "Developing responsive, data-driven interfaces for wealth-tech and financial-planning platforms, focusing on reusable components, performance, accessibility and modern frontend technologies.",
+
+    projects: [
+      {
+        name: "MoneyWorks4Me",
+        link: "https://www.moneyworks4me.com/",
+        description:
+          "Wealth research and investment platform offering stock and mutual fund research, screeners, portfolio tools, dashboards, reports and financial calculators.",
+
+        contributions: [
+          "Built reusable interfaces using React.js, JavaScript, TypeScript, HTML5, CSS3, SCSS and Bootstrap.",
+          "Developed dynamic dashboards, screeners, listing pages, portfolio tools, reports and financial calculators.",
+          "Led frontend development of Portfolio Verdict Reports with Puppeteer PDF exports.",
+          "Built an auto-filled agreement workflow using PHPWord.",
+          "Contributed to site-wide theme migration, responsive improvements, and React and Node.js upgrades.",
+          "Improved accessibility, SEO and production quality through ARIA, keyboard navigation, Lighthouse audits, canonical URLs and debugging."
+        ],
+
+        modules: [
+          "Stock Screener",
+          "Company Detail Pages",
+          "Mutual Fund Screener",
+          "Investment Dashboard",
+          "Portfolio Manager",
+          "Watchlist",
+          "Financial Planning",
+          "Calculators",
+          "Portfolio Verdict Report"
+        ],
+
+        technologies: [
+          "React.js", "JavaScript", "TypeScript", "HTML5",
+          "CSS3", "SCSS", "Bootstrap", "PHP", "Node.js", "Puppeteer"
+        ]
+      },
+
+      {
+        name: "Third Rock Wealth",
+        link: "https://thirdrockwealth.com/",
+        description:
+          "Mutual fund distribution and financial-planning platform covering fund research, financial calculators, client onboarding, risk profiling, goal planning, KYC verification and investment workflows.",
+
+        contributions: [
+          "Built responsive interfaces using HTML5, CSS3, Vanilla JavaScript and reusable frontend patterns.",
+          "Developed fund screeners, fund-detail pages, comparison tools, portfolio-overlap tools, watchlists and financial calculators.",
+          "Integrated PHP JSON APIs using Fetch API to display dynamic fund, portfolio, session and customer information.",
+          "Contributed to registration, risk profiling, financial goals, fund planning, KYC verification and investment workflows.",
+          "Implemented validation, authentication-aware UI states, accessibility, SEO-friendly routing, error handling and cross-browser compatibility.",
+          "Performed AI-assisted testing with manual verification."
+        ],
+
+        modules: [
+          "Fund Screener",
+          "Fund Detail Pages",
+          "Fund Comparison",
+          "Portfolio Overlap",
+          "Watchlist",
+          "Calculators",
+          "Risk Profiling",
+          "Goal Planning",
+          "KYC Verification"
+        ],
+
+        technologies: [
+          "HTML5", "CSS3", "JavaScript",
+          "Bootstrap", "Fetch API", "PHP JSON API"
+        ]
+      }
+    ]
   },
+
   {
-    role: "Front-End Developer",
     company: "HMX Media",
     date: "May 2021 – November 2023",
-    detail: "Worked on client projects including Dell, Mizuno and Royal Enfield. Developed responsive interfaces from Figma designs, optimized CSS and JavaScript performance, implemented dynamic UI behaviour and form validation, and worked on product callouts and interactive zoom functionality."
+    role: "Frontend Developer",
+    detail:
+      "Developed interactive and responsive web experiences for global product visualization projects, collaborating with design, development and modeling teams.",
+
+    projects: [
+      {
+        name: "Dell",
+        description:
+          "Worked on interactive product visualization experiences and frontend modules for Dell.",
+
+        contributions: [
+          "Developed responsive frontend interfaces and interactive product modules.",
+          "Implemented UI interactions and worked on product visualization features.",
+          "Collaborated with the modeling team to coordinate frontend and 3D product integration."
+        ],
+
+        modules: [
+          "Product Visualization",
+          "Interactive Modules",
+          "Responsive UI"
+        ],
+
+        technologies: [
+          "HTML5", "CSS3", "JavaScript", "jQuery"
+        ]
+      },
+
+      {
+        name: "Mizuro",
+        description:
+          "Contributed to interactive product visualization and frontend development.",
+
+        contributions: [
+          "Developed frontend interfaces and interactive product experiences.",
+          "Worked with the RT team on modeling-related integration.",
+          "Checked zoom-in and zoom-out interactions and investigated jerky transitions and product behavior issues."
+        ],
+
+        modules: [
+          "Product Visualization",
+          "Zoom Interactions",
+          "Interactive UI"
+        ],
+
+        technologies: [
+          "HTML5", "CSS3", "JavaScript", "jQuery"
+        ]
+      },
+
+      {
+        name: "Royal Enfield",
+        description:
+          "Contributed to frontend implementation for interactive product experiences.",
+
+        contributions: [
+          "Developed and maintained responsive frontend components.",
+          "Implemented interactive UI elements and supported product visualization workflows.",
+          "Collaborated with team members to maintain UI quality and functionality."
+        ],
+
+        modules: [
+          "Product UI",
+          "Interactive Modules",
+          "Responsive Interfaces"
+        ],
+
+        technologies: [
+          "HTML5", "CSS3", "JavaScript", "jQuery"
+        ]
+      }
+    ]
   },
+
   {
-    role: "UI Developer",
     company: "The Alchemist Ark",
     date: "June 2017 – May 2021",
-    detail: "Worked on MoneyWorks4Me, converting designs into responsive, pixel-perfect web pages using HTML5, CSS3, JavaScript and Bootstrap. Developed interactive UI components, customized WordPress themes, created email templates and implemented SEO-friendly frontend practices."
+    role: "Frontend Developer",
+    detail:
+      "Built responsive websites and web interfaces using HTML5, CSS3, JavaScript, Bootstrap and jQuery. Worked on website development, reusable UI components, responsive layouts, email templates and WordPress websites, ensuring cross-browser compatibility and pixel-perfect implementation."
   }
 ];
+
 
 
 const projects = [
@@ -140,7 +284,7 @@ useEffect(() => {
         <p className="hero-role">Senior Front-End Developer <b>|</b> UI Developer <b>|</b> React.js Developer <b>|</b> Web Developer</p>
         <p className="intro">I build responsive, accessible and visually polished web experiences. With 7+ years of front-end development experience, I turn designs into clean, user-friendly interfaces using modern web technologies.</p>
         <div className="hero-actions">
-          <a className="btn gold" href="#contact">Let’s Connect <ArrowUpRight size={15}/></a>
+          <a className="btn gold" href="./geeta_UI _dev_resume.pdf" target="_blank">  Download CV <ArrowUpRight size={15}/></a>
           <a className="btn outline" href="#projects">View Projects <ArrowUpRight size={15}/></a>
         </div>
         <div className="hero-meta"><span><MapPin size={13}/> Pune, India</span><span><Code2 size={13}/> 7+ Years Experience</span><span><Sparkles size={13}/> UI focused</span></div>
@@ -169,12 +313,80 @@ useEffect(() => {
       </div>
     </section>
 
-    <section className="journey polygon-bg">
-      <div className="container narrow">
-        <SectionTitle eyebrow="MY EXPERIENCE">Career Journey</SectionTitle>
-        <div className="timeline">{experience.map((item,i)=><article className="timeline-item" key={item.company+item.date}><div className="timeline-marker">{String(i+1).padStart(2,"0")}</div><div className="timeline-content"><div className="timeline-top"><h3>{item.company}</h3><span>{item.date}</span></div><h4>{item.role}</h4><p>{item.detail}</p></div></article>)}</div>
-      </div>
-    </section>
+    
+<section className="journey polygon-bg" id="experience">
+  <div className="container narrow">
+    <SectionTitle eyebrow="MY EXPERIENCE">Career Journey</SectionTitle>
+
+    <div className="timeline">
+      {experience.map((item, i) => (
+        <article
+          className="timeline-item"
+          key={item.company + item.date}
+        >
+          <div className="timeline-marker">
+            {String(i + 1).padStart(2, "0")}
+          </div>
+
+          <div className="timeline-content">
+            <div className="timeline-top">
+              <h3>{item.company}</h3>
+              <span>{item.date}</span>
+            </div>
+
+            <h4>{item.role}</h4>
+            <p>{item.detail}</p>
+
+            {item.projects && (
+              <div className="experience-projects">
+                {item.projects.map((project) => (
+                  <div className="experience-project" key={project.name}>
+                    <div className="project-heading">
+                      <h4>{project.name}</h4>
+                      <a
+                        href={project.link}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Live Website ↗
+                      </a>
+                    </div>
+
+                    <p className="project-description">
+                      {project.description}
+                    </p>
+
+                    <h5>Key Contributions</h5>
+                    <ul>
+                      {project.contributions.map((point, index) => (
+                        <li key={index}>{point}</li>
+                      ))}
+                    </ul>
+
+                    <h5>Key Modules</h5>
+                    <div className="project-modules">
+                      {project.modules.map((module) => (
+                        <span key={module}>{module}</span>
+                      ))}
+                    </div>
+
+                    <h5>Technologies</h5>
+                    <div className="project-tech">
+                      {project.technologies.map((tech) => (
+                        <span key={tech}>{tech}</span>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
 
     <section className="philosophy section-dark">
       <div className="container">

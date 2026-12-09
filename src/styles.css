@@ -695,6 +695,9 @@ h1, h2, .section-title h2{
   background-size: 160px 150px;
   animation: geometricMovement 35s linear infinite;
 }
+.polygon-bg.journey{
+ animation: none;
+}
 
 @keyframes geometricMovement {
   from {
@@ -1528,7 +1531,108 @@ svg {
   }
 }
 
+.experience-projects {
+  margin-top: 28px;
+  display: grid;
+  gap: 22px;
+}
 
+.experience-project {
+  padding: 22px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.035);
+}
 
+.project-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 
+.project-heading h4 {
+  margin: 0;
+  font-size: 21px;
+}
 
+.project-heading a {
+  color: #b8e986;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.project-description {
+  margin: 14px 0 20px;
+  line-height: 1.7;
+}
+
+.experience-project h5 {
+  margin: 20px 0 10px;
+  font-size: 13px;
+  color: #b8e986;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.experience-project ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.experience-project li {
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+
+.project-modules,
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-modules span,
+.project-tech span {
+  padding: 7px 11px;
+  border-radius: 6px;
+  font-size: 12px;
+  background: rgba(184, 233, 134, 0.08);
+  border: 1px solid rgba(184, 233, 134, 0.18);
+}
+
+@media (max-width: 600px) {
+  .experience-project {
+    padding: 16px;
+  }
+
+  .project-heading h4 {
+    font-size: 18px;
+  }
+
+  .project-heading {
+    align-items: flex-start;
+  }
+}
+
+/* Remove animations from Career Journey section */
+.journey .timeline-item,
+.journey .timeline-marker,
+.journey .timeline-content,
+.journey .experience-project,
+.journey .project-heading,
+.journey .project-modules span,
+.journey .project-tech span {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+}
+
+/* Disable scroll reveal effects */
+.journey .timeline-item,
+.journey .timeline-content,
+.journey .experience-project {
+  visibility: visible !important;
+}
